@@ -10,9 +10,11 @@ You know that sound.
 
 Now ask the question:
 
-**What happens when the same chord belongs to a different tonal center?**
+**What happens when the same chord belongs to different tonal centers?**
 
 That's CTL's invitation.
+
+
 
 It starts from a familiar musical object and lets you change the surrounding tonal environment, while hearing and comparing the result.
 
