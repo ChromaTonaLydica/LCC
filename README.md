@@ -1,14 +1,21 @@
-### ChromaTonaLydica 
+### ChromaTonaLydica
 
-— by Peter Somi · 
-Inspired by George Russell's Lydian Chromatic Concept
+— by Peter Somi · Inspired by George Russell's Lydian Chromatic Concept
 
+**An interactive atlas of tonal gravity, chords, and scales.**
 
-Play C–E–G. \n
-You know that sound. \n
-Now ask the question: what happens when the same chord belongs to a different tonal centers? \n
+Play C–E–G.
 
-That's CTL's invitation. \n
+You know that sound.
+
+Now ask the question:
+
+**What happens when the same chord belongs to a different tonal center?**
+
+That's CTL's invitation.
+
 It starts from a familiar musical object and lets you change the surrounding tonal environment, while hearing and comparing the result.
 
-This independent educational tool is not an official edition or a substitute for the original Lydian Chromatic Concept of Tonal Organization work.
+Instead of presenting harmony as a fixed set of rules, CTL encourages exploration through listening, comparison, and experimentation.
+
+This independent educational tool is not an official edition or a substitute for George Russell's *Lydian Chromatic Concept of Tonal Organization*. It is inspired by many of its principles while introducing its own ways of exploring tonal relationships.
