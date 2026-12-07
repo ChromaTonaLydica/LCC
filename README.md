@@ -4,7 +4,8 @@
 Inspired by George Russell's Lydian Chromatic Concept
 
 
-Play C–E–G. You know that sound. 
+Play C–E–G. 
+You know that sound. 
 Now ask the question: what happens when the same chord belongs to a different tonal centers?
 That's CTL's invitation. 
 It starts from a familiar musical object and lets you change the surrounding tonal environment, while hearing and comparing the result.
