@@ -2,6 +2,10 @@
 
 — by Peter Somi · Inspired by George Russell's Lydian Chromatic Concept
 
+🚀 **Live demo:** [ChromaTonaLydica](https://chromatonalydica.github.io/LCC/)
+
+
+
 **An interactive atlas of tonal gravity, chords, and scales.**
 
 Play C–E–G.
