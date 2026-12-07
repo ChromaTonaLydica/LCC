@@ -1,1 +1,4 @@
-### ChromaTonaLydica — by Peter Somi · Inspired by George Russell's Lydian Chromatic Concept
+### ChromaTonaLydica 
+
+— by Peter Somi · 
+Inspired by George Russell's Lydian Chromatic Concept
